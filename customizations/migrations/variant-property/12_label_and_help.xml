@@ -1,0 +1,8 @@
+<AML>
+  <Item type="Field" action="edit" id="6084805637904FD1A306AF44B372613E">
+    <label>Make/Buy</label>
+  </Item>
+  <Item type="Field" action="edit" id="C9F40FA25C594660A794D494F40DA2F3">
+    <show_help>0</show_help>
+  </Item>
+</AML>

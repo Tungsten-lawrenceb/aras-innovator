@@ -1,0 +1,10 @@
+<AML>
+  <Item type="Field" action="edit" id="C9F40FA25C594660A794D494F40DA2F3">
+    <width>28</width>
+    <css><![CDATA[{$this field rule} select, {$this field rule} input
+{
+  width: 28px;
+  min-width: 28px;
+}]]></css>
+  </Item>
+</AML>

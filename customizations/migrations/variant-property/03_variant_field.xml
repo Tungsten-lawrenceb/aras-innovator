@@ -1,0 +1,22 @@
+<AML>
+  <Item type="Body" action="edit" id="83907DEF8B3044A08BDCBB77B1C0517E">
+    <Relationships>
+      <Item type="Field" action="add">
+        <name>variant</name>
+        <label>Variant</label>
+        <label_position>top</label_position>
+        <field_type>dropdown</field_type>
+        <propertytype_id keyed_name="variant" type="Property">058D0153F63B4FD4A1DED6D8338F79B5</propertytype_id>
+        <x>470</x>
+        <y>10</y>
+        <width>60</width>
+        <height>18</height>
+        <tab_index>4</tab_index>
+        <tab_stop>1</tab_stop>
+        <is_visible>1</is_visible>
+        <is_disabled>0</is_disabled>
+        <list_no_blank>1</list_no_blank>
+      </Item>
+    </Relationships>
+  </Item>
+</AML>

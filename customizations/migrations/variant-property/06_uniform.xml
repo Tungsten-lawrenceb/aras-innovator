@@ -1,0 +1,21 @@
+<AML>
+  <Item type="Field" action="edit" id="C9F40FA25C594660A794D494F40DA2F3">
+    <x>134</x>
+    <y>90</y>
+    <width>40</width>
+    <font_size>8pt</font_size>
+    <font_family>arial, helvetica, sans-serif</font_family>
+    <font_weight>bold</font_weight>
+    <font_color>#333333</font_color>
+  </Item>
+  <Item type="Field" action="edit" id="462AB69CE2FE49B29F34394A4A2D7A5B">
+    <x>194</x>
+    <y>90</y>
+    <width>60</width>
+  </Item>
+  <Item type="Field" action="edit" id="6084805637904FD1A306AF44B372613E">
+    <x>274</x>
+    <y>90</y>
+    <width>80</width>
+  </Item>
+</AML>

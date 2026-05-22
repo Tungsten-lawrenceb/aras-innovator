@@ -18,3 +18,16 @@ Thumbs.db
 # Aras Update / install download artifacts
 *.msi
 *.zip
+
+# OAuth state / SQLite databases
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-shm
+*.db-wal
+
+# SQL Server backup artifacts (in case anyone runs a backup into the repo dir)
+*.trn
+
+# Local PowerShell session logs
+*.log

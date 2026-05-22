@@ -1,0 +1,20 @@
+<AML>
+  <Item type="List" action="add">
+    <name>MCP_Part_Variants</name>
+    <label>Part Variant Codes</label>
+    <description>Allowed values for Part.variant (00..99). Consumed by MCP_NumberPart.</description>
+    <Relationships>
+      <Item type="Value" action="add"><value>01</value><label>01</label><sort_order>10</sort_order></Item>
+      <Item type="Value" action="add"><value>02</value><label>02</label><sort_order>20</sort_order></Item>
+      <Item type="Value" action="add"><value>03</value><label>03</label><sort_order>30</sort_order></Item>
+      <Item type="Value" action="add"><value>04</value><label>04</label><sort_order>40</sort_order></Item>
+      <Item type="Value" action="add"><value>05</value><label>05</label><sort_order>50</sort_order></Item>
+      <Item type="Value" action="add"><value>06</value><label>06</label><sort_order>60</sort_order></Item>
+      <Item type="Value" action="add"><value>07</value><label>07</label><sort_order>70</sort_order></Item>
+      <Item type="Value" action="add"><value>08</value><label>08</label><sort_order>80</sort_order></Item>
+      <Item type="Value" action="add"><value>09</value><label>09</label><sort_order>90</sort_order></Item>
+      <Item type="Value" action="add"><value>10</value><label>10</label><sort_order>100</sort_order></Item>
+      <Item type="Value" action="add"><value>99</value><label>99 (all-variant doc only)</label><sort_order>990</sort_order></Item>
+    </Relationships>
+  </Item>
+</AML>

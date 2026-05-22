@@ -1,0 +1,16 @@
+<AML>
+  <Item type="Field" action="edit" id="462AB69CE2FE49B29F34394A4A2D7A5B">
+    <x>182</x>
+  </Item>
+  <Item type="Field" action="edit" id="6084805637904FD1A306AF44B372613E">
+    <x>262</x>
+    <width>68</width>
+  </Item>
+  <Item type="Field" action="edit" id="1B361D2AA6D04845815AFFD170F9E638">
+    <x>350</x>
+  </Item>
+  <Item type="Field" action="edit" id="74753A9B28324AE4AA0B608F55755441">
+    <x>290</x>
+    <y>211</y>
+  </Item>
+</AML>

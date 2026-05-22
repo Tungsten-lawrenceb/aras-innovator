@@ -1,0 +1,7 @@
+<AML>
+  <Item type="Part" action="add">
+    <classification>Component/311 - Resistors SM</classification>
+    <variant>02</variant>
+    <name>__TEST AUTONUM (delete me)</name>
+  </Item>
+</AML>

@@ -1,0 +1,23 @@
+<AML>
+  <Item type="ItemType" action="edit" where="[ITEMTYPE].NAME='Part'">
+    <Relationships>
+      <Item type="Property" action="add">
+        <name>variant</name>
+        <label>Variant</label>
+        <data_type>list</data_type>
+        <data_source keyed_name="MCP_Part_Variants" type="List">AE72C087CA64421E9D1127D7087E799E</data_source>
+        <stored_length>2</stored_length>
+        <default_value>01</default_value>
+        <is_required>1</is_required>
+        <is_hidden>0</is_hidden>
+        <is_hidden2>0</is_hidden2>
+        <readonly>0</readonly>
+        <prop_type>data</prop_type>
+        <sort_order>144</sort_order>
+        <column_alignment>left</column_alignment>
+        <column_width>60</column_width>
+        <help_text>Two-digit variant suffix (DD in ABB-CCCCC-DD). Defaults to 01.</help_text>
+      </Item>
+    </Relationships>
+  </Item>
+</AML>
