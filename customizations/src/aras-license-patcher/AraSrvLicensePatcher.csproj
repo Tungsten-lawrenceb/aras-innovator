@@ -8,4 +8,8 @@
   <ItemGroup>
     <PackageReference Include="Mono.Cecil" Version="0.11.5" />
   </ItemGroup>
+  <ItemGroup>
+    <!-- decomp-after holds a human-readable decompile dump (illegal <>n__* identifiers); reference only, never compiled -->
+    <Compile Remove="decomp-after\**\*.cs" />
+  </ItemGroup>
 </Project>
